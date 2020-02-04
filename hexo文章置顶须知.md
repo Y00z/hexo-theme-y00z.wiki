@@ -7,5 +7,6 @@ npm uninstall hexo-generator-index --save
 npm install hexo-generator-index-pin-top --save
 ```
 
-然后在md文章中的front-matter中加入
+然后在md文章中的front-matter块中加入
+
 top: true
